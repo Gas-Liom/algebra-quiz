@@ -154,8 +154,7 @@ func (qz *Quiz) showResults(name string) {
 	fmt.Println("\n  Thanks for taking the Algebra Quiz. Keep practising!\n")
 }
 
-// ─── Helpers ─────────────────────────────────────────────────────────────────
-
+// Helpers
 func readAnswer() int {
 	validChoices := map[string]int{
 		"A": 0, "B": 1, "C": 2, "D": 3,
